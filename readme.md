@@ -171,7 +171,7 @@ O projeto foi desenvolvido em equipe como parte do Projeto Integrador da Fatec B
 - Guilherme
 - Gustavo
 - Lucas
-- Silvio
+- Gabriel
 
 ## Documentação
 
